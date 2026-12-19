@@ -1,0 +1,6 @@
+nflreadpy
+polars
+pandas
+numpy
+pyarrow
+streamlit
